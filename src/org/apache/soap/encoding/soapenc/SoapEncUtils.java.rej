@@ -1,0 +1,16 @@
+***************
+*** 165,170 ****
+    public static final String ATTR_MUST_UNDERSTAND = "mustUnderstand";
+    public static final String ATTR_TYPE = "type";
+    public static final String ATTR_NULL = "null";
+    public static final String ATTR_ARRAY_TYPE = "arrayType";
+    public static final String ATTR_REFERENCE = "href";
+    public static final String ATTR_ID = "id";
+--- 165,171 ----
+    public static final String ATTR_MUST_UNDERSTAND = "mustUnderstand";
+    public static final String ATTR_TYPE = "type";
+    public static final String ATTR_NULL = "null";
++   public static final String ATTR_NIL  = "nil";
+    public static final String ATTR_ARRAY_TYPE = "arrayType";
+    public static final String ATTR_REFERENCE = "href";
+    public static final String ATTR_ID = "id";
